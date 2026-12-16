@@ -1,0 +1,19 @@
+[[redirects]]
+from = "^/about/?$"
+to = "https://tcu.academia.edu/StephanieWyatt"
+permanent = true
+
+[[redirects]]
+from = "^/site/?$"
+to = "https://stephaniewyatt.net/"
+permanent = true
+
+[[redirects]]
+from = "^/home/?$"
+to = "https://stephaniewyatt.net/"
+permanent = true
+
+[[redirects]]
+from = "^/.*$"
+to = "https://tcu.academia.edu/StephanieWyatt"
+permanent = true
